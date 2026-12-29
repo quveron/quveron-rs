@@ -1,0 +1,11 @@
+[package]
+name = "quveron-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+bech32 = "0.11"
+bip39 = "2"
+fips204 = "0.4"
+sha3 = "0.10"
